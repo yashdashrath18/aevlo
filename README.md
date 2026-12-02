@@ -1,4 +1,6 @@
-# Aevlo: Breathe slower, feel calmer
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Aevlo banner" width="100%">
+</p>
 
 Aevlo is a breathing trainer for slowing down, relaxing before sleep, or resetting during a stressful day. Pick an exercise or a calming session, follow the circle, and finish calmer in a few minutes. No account, no ads, no internet needed.
 
