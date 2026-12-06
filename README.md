@@ -23,9 +23,9 @@ Aevlo is a breathing trainer for slowing down, relaxing before sleep, or resetti
 - Custom breathing patterns: name one, pick a pastel colour, set inhale, hold, exhale and hold in seconds (1 to 12 each), plus default rounds or minutes. Edit, duplicate or delete any pattern. Deleted patterns go to Trash with restore for 30 days.
 - History and stats: current streak, total minutes breathed, total sessions, favourite exercise, a weekly bar chart of minutes per day for the last 7 days, and a calm trend over the last 14 days. History is searchable, filterable and sortable.
 - Daily practice: a daily goal in minutes, a today progress ring and streak count, and gentle reminders at up to two times of day. Reminders are local only and are never guaranteed if the app is fully closed, because there is no server.
-- Calm synthesised sounds and haptics, made in code with Web Audio, no sound files: soft pops, chimes, rain, ocean waves and a low warm drone. Sound, haptics, spoken phase cues and Reduce Motion can all be turned on or off in Settings.
+- Calm synthesised sounds and haptics, sounds synthesized in code, no sound files: soft pops, chimes, rain, ocean waves and a low warm drone. Sound, haptics, spoken phase cues and Reduce Motion can all be turned on or off in Settings.
 - Lavender, white and purple design with pastel cards and SVG blob mascots.
-- Works fully offline. All data is stored only on the device, in local storage. No account, no server, no tracking.
+- Works fully offline. All data is stored only on the device, in local device storage. No account, no server, no tracking.
 
 ## Honest limits
 
@@ -36,7 +36,7 @@ Aevlo is a breathing trainer for slowing down, relaxing before sleep, or resetti
 
 ## Status
 
-Working prototype, built November 2026. A signed Android APK also exists (Aevlo.apk, 69K, package com.yashdashrath.aevlo, debug-signed, targetSdk 35). No Play Store claim.
+Working prototype, built November 2026. Native rebuild in TypeScript with React Native (Expo), no WebView, built locally. Phone testing and store release pending. No Play Store claim.
 
 ## Showcase only
 
